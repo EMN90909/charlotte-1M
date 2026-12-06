@@ -1,0 +1,32 @@
+{
+  "separator": " ",
+  "records": "LF",
+  "header": true,
+  "columns": [
+    "iso2",
+    "iso3",
+    "iso_numeric",
+    "iso_status",
+    "name",
+    "official_name",
+    "continent",
+    "subregion",
+    "un_status",
+    "capital_or_seat",
+    "currencies",
+    "currency_codes",
+    "calling_codes",
+    "routing_prefixes",
+    "internet_domains",
+    "listed_languages",
+    "area_km2",
+    "landlocked",
+    "listed_land_neighbors",
+    "fact"
+  ],
+  "inherit": false,
+  "bool01": false,
+  "quotes": true,
+  "nulls": false,
+  "types": {}
+}

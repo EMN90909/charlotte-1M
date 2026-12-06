@@ -37,3 +37,7 @@ The repeated system message intentionally anchors every example to Charlotte's i
 ## World history expansion
 
 `basic/set6.nqsv` through `basic/set10.nqsv` contain 100 supervised world-history examples. See [world history dataset notes](basic/WORLD_HISTORY.md) and the [NQSV parsing profile](basic/world_history.profile.json) for schema, split and review details.
+
+## Country and continent expansion
+
+`basic/set11.nqsv` through `basic/set17.nqsv` add 507 country and continent question/answer records. The [country reference collection](countries/README.md) includes 250 entities and seven regional summaries, along with explicit NQSV profiles, source attribution and ODbL license. Keep these source-derived files under their documented license.

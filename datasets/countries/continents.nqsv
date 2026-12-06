@@ -1,0 +1,8 @@
+continent un_member_observer_associated_count reference_entity_count facts
+"Africa" "54" "59" "Africa contains 54 UN member states. It spans the equator and includes the Sahara, Congo Basin, and Great Rift Valley."
+"Asia" "48" "51" "Asia is the largest continent by land area. It includes the Himalayas and extensive arid, tropical and temperate regions."
+"Europe" "44" "52" "Europe lies west of much of Asia; their land boundary is conventional rather than an ocean separation."
+"North America" "23" "42" "North America includes Canada, the United States, Mexico, Central America and the Caribbean in this seven-continent grouping."
+"South America" "12" "14" "South America includes the Andes and much of the Amazon Basin. Its countries and territories have diverse languages and ecosystems."
+"Oceania" "14" "27" "Oceania is a geographic region including Australia, New Zealand, Melanesia, Micronesia and Polynesia. In this dataset it represents the Australia/Oceania continent grouping."
+"Antarctica" "0" "5" "Antarctica is an ice-covered continent governed through the Antarctic Treaty System. It has no sovereign countries or permanent resident population. This dataset also groups several subantarctic territories in an Antarctic-region category, not all on the continent itself."
