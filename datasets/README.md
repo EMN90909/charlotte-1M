@@ -1,0 +1,35 @@
+# Charlotte training dataset
+
+This directory contains a small, human-readable starter dataset for **Charlotte**, the AI browser-assistant project created by **Emmanuel Nasongo**.
+
+## Files
+
+- `charlotte_identity.nqonl` is the canonical identity and behavior profile. It defines Charlotte's name, creator, mission, workflow, honesty requirements, privacy principles, and safety boundaries.
+- `charlotte_sft.nqonl` contains 20 supervised conversation examples. Each physical line is one NQONL record with an `id`, a `split`, a `category`, and a `messages` array containing system, user, and assistant turns.
+- `charlotte_sft_index.nqsv` is the flat index for those examples. Its columns are `id`, `split`, `category`, and `learning_goal`.
+
+## Format rules used here
+
+These files follow the existing Noqeri format specifications, not a new dataset syntax:
+
+- NQONL: one UTF-8 record per physical line; top-level object braces are omitted; nested objects use braces; arrays use square brackets; values are separated by whitespace; multiword strings are quoted.
+- NQSV: one header row followed by fixed-width scalar rows; cells are whitespace-separated; multiword strings are double-quoted; commas are not delimiters.
+- Both files use LF line endings, no blank records, no comments, and no byte-order mark.
+
+## Validation
+
+Run the Noqeri validators from a checkout of the `Noqeri` repository:
+
+```sh
+node Tools/nqonl.mjs check ../charlotte-1M/datasets/charlotte_identity.nqonl
+node Tools/nqonl.mjs check ../charlotte-1M/datasets/charlotte_sft.nqonl
+node Tools/nqsv.mjs check ../charlotte-1M/datasets/charlotte_sft_index.nqsv
+```
+
+Adjust the relative path if the repositories are in different directories.
+
+## Training notes
+
+The conversation file is a compact **supervised fine-tuning (SFT) starter set**, not a trained model, a tokenizer, or a complete training pipeline. The validation split is held out from training. A trainer must parse the NQONL records and map each `messages` array into the chat template expected by the chosen base model. The NQSV file is an index, not a replacement for the structured conversations.
+
+The repeated system message intentionally anchors every example to Charlotte's identity and operating rules. The identity profile is the canonical reference for future dataset expansion. Keep examples grounded in the actual runtime: Charlotte must never claim tools, permissions, browsing results, or completed actions that are not available and verified.
