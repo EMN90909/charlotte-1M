@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "expansion": "English language and grammar expansion",
+  "provenance": "Original authored instructional prompts and explanations. No external dataset rows were imported.",
+  "profile": "english.profile.json",
+  "files": [
+    {
+      "path": "datasets/english/set84.nqsv",
+      "category": "grammar_fundamentals",
+      "total": 35,
+      "train": 28,
+      "validation": 7
+    },
+    {
+      "path": "datasets/english/set85.nqsv",
+      "category": "sentence_structure_punctuation",
+      "total": 35,
+      "train": 28,
+      "validation": 7
+    },
+    {
+      "path": "datasets/english/set86.nqsv",
+      "category": "editing_and_usage",
+      "total": 35,
+      "train": 28,
+      "validation": 7
+    },
+    {
+      "path": "datasets/english/set87.nqsv",
+      "category": "vocabulary_reading_writing",
+      "total": 35,
+      "train": 28,
+      "validation": 7
+    }
+  ],
+  "total": 140,
+  "train": 112,
+  "validation": 28,
+  "checks": {
+    "six_fields": true,
+    "unique_new_ids": true,
+    "unique_normalized_new_prompts": true,
+    "all_records_nonempty": true,
+    "split_values_valid": true,
+    "quote_aware_parse": true,
+    "full_existing_corpus_deduplication": false,
+    "semantic_deduplication": false,
+    "human_review_pending": true,
+    "upstream_noqeri_validator_run": false
+  },
+  "content_notes": [
+    "Set 84 covers core grammar and agreement.",
+    "Set 85 covers sentence structure and punctuation.",
+    "Set 86 covers editing, usage and grammatical transformations.",
+    "Set 87 covers vocabulary, collocations, reading and practical writing.",
+    "Validation prompts are held out from the training split but are not an independent benchmark.",
+    "British and American English differences are identified where usage varies; examples otherwise use broadly standard international English."
+  ]
+}
