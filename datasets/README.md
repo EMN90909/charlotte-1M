@@ -33,3 +33,7 @@ Adjust the relative path if the repositories are in different directories.
 The conversation file is a compact **supervised fine-tuning (SFT) starter set**, not a trained model, a tokenizer, or a complete training pipeline. The validation split is held out from training. A trainer must parse the NQONL records and map each `messages` array into the chat template expected by the chosen base model. The NQSV file is an index, not a replacement for the structured conversations.
 
 The repeated system message intentionally anchors every example to Charlotte's identity and operating rules. The identity profile is the canonical reference for future dataset expansion. Keep examples grounded in the actual runtime: Charlotte must never claim tools, permissions, browsing results, or completed actions that are not available and verified.
+
+## World history expansion
+
+`basic/set6.nqsv` through `basic/set10.nqsv` contain 100 supervised world-history examples. See [world history dataset notes](basic/WORLD_HISTORY.md) and the [NQSV parsing profile](basic/world_history.profile.json) for schema, split and review details.
