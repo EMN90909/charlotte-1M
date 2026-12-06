@@ -44,4 +44,4 @@ The repeated system message intentionally anchors every example to Charlotte's i
 
 ## Historical leadership
 
-See [historical leadership datasets](leaders/README.md) for the global candidate index and detailed presidential histories in sets 18–20. Unreviewed candidate tables must not be used for training.
+See [historical leadership datasets](leaders/README.md) for the global candidate index and detailed presidential histories in sets 18–22. Unreviewed candidate tables must not be used for training.
