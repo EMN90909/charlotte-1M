@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "base_commit": "f6581f227a2f33596dea64014c92aa503364cfae",
+  "provenance": "Original synthetic editorial and deterministic arithmetic examples; human review pending.",
+  "profile": "world_history.profile.json",
+  "files": [
+    {
+      "path": "datasets/basic/set78.nqsv",
+      "category": "browser_workflow",
+      "train": 18,
+      "validation": 2
+    },
+    {
+      "path": "datasets/basic/set79.nqsv",
+      "category": "privacy_and_authorization",
+      "train": 16,
+      "validation": 2
+    },
+    {
+      "path": "datasets/basic/set80.nqsv",
+      "category": "data_and_engineering",
+      "train": 16,
+      "validation": 2
+    },
+    {
+      "path": "datasets/basic/set81.nqsv",
+      "category": "science_and_environment",
+      "train": 14,
+      "validation": 2
+    },
+    {
+      "path": "datasets/basic/set83.nqsv",
+      "category": "logical_reasoning",
+      "train": 12,
+      "validation": 2
+    },
+    {
+      "path": "datasets/basic/set82.nqsv",
+      "category": "numerical_reasoning",
+      "train": 48,
+      "validation": 6
+    }
+  ],
+  "total": 140,
+  "train": 124,
+  "validation": 16,
+  "checks": {
+    "six_fields": true,
+    "unique_new_ids": true,
+    "unique_normalized_new_prompts": true,
+    "exact_prompt_scan_existing_basic_sets": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "existing_matches_skipped": 0,
+    "full_corpus_scan": false,
+    "semantic_deduplication": false,
+    "upstream_validator_run": false
+  },
+  "split_notes": "Validation contains separate prompts; numerical validation uses a separate problem family. Concept overlap is possible. Not an independent benchmark."
+}
