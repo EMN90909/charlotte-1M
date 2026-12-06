@@ -1,0 +1,24 @@
+{
+  "separator": " ",
+  "records": "LF",
+  "header": true,
+  "columns": [
+    "id",
+    "group",
+    "sport",
+    "person_or_team",
+    "geographic_association",
+    "competition_metric",
+    "start_year",
+    "end_year",
+    "achievement",
+    "duration_definition",
+    "reference",
+    "review_status"
+  ],
+  "inherit": false,
+  "bool01": false,
+  "quotes": true,
+  "nulls": false,
+  "types": {}
+}

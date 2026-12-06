@@ -49,3 +49,7 @@ See [historical leadership datasets](leaders/README.md) for the global candidate
 ## Celebrity and world sports expansion
 
 See [celebrity profiles](celebrities/README.md) (basic sets 23–24) and [world sports](sports/README.md) (basic sets 25–29). Imported public-figure snapshots are separate from editorial Q&A; all new factual profiles need independent review before production training.
+
+## Global leadership, sports history and biographies
+
+Sets 30–36 cover 195 core countries and 55 other geographic entities; sets 37–40 cover historical sporting achievements, measured streaks and legends; sets 41–42 extend celebrity biographies. Existing sets 23–24 now contain longer biographies. Reference tables in leaders, sports and celebrities also have numbered set filenames starting at 43; see each directory README for schemas, source limitations and exclusions. Do not automatically ingest duplicate compatibility files or unreviewed leadership claims into factual SFT.

@@ -11,7 +11,8 @@
     "occupation",
     "notable_fact",
     "review_status",
-    "reference_lookup"
+    "reference_lookup",
+    "short_biography"
   ],
   "inherit": false,
   "bool01": false,

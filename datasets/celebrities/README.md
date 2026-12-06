@@ -9,3 +9,7 @@ Snapshot 2026-12-07. This is a starter collection, not a comprehensive list of e
 Further reference: Pantheon project https://pantheon.world/data/datasets (not imported); Wikidata https://www.wikidata.org/wiki/Wikidata:Data_access/en . Additional country-level representation, dates, filmographies, discographies and biographies remain to be added.
 
 NQSV v0.1.1: full-width quoted string cells, LF, no inheritance; external profiles included. Unique first-column IDs and quote-aware round-trip checked, native validator not run.
+
+## Biography expansion
+
+All 151 existing editorial profiles and sets 23–24 were expanded to short biographies with added career or background context. Sets 41–42 add 47 further profiles across additional countries and fields. The numbered public-figure biography snapshot contains 219 source-derived mini biographies, with recorded birth year and source descriptions where available; it is separate from supervised training and does not imply independently verified current status. The numbered additional profiles table retains source lookup links. All editorial biographies require further row-by-row verification; country association is not necessarily citizenship. Original public-figure snapshot remains for compatibility; do not train on both copies.

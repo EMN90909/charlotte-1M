@@ -1,0 +1,24 @@
+{
+  "separator": " ",
+  "records": "LF",
+  "header": true,
+  "columns": [
+    "id",
+    "name",
+    "native_name",
+    "citizenship_codes",
+    "birth_year",
+    "birth_date",
+    "wikidata_id",
+    "public_description",
+    "source_url",
+    "source_snapshot",
+    "review_status",
+    "short_biography"
+  ],
+  "inherit": false,
+  "bool01": false,
+  "quotes": true,
+  "nulls": false,
+  "types": {}
+}
