@@ -45,3 +45,7 @@ The repeated system message intentionally anchors every example to Charlotte's i
 ## Historical leadership
 
 See [historical leadership datasets](leaders/README.md) for the global candidate index and detailed presidential histories in sets 18–22. Unreviewed candidate tables must not be used for training.
+
+## Celebrity and world sports expansion
+
+See [celebrity profiles](celebrities/README.md) (basic sets 23–24) and [world sports](sports/README.md) (basic sets 25–29). Imported public-figure snapshots are separate from editorial Q&A; all new factual profiles need independent review before production training.

@@ -1,0 +1,20 @@
+{
+  "separator": " ",
+  "records": "LF",
+  "header": true,
+  "columns": [
+    "id",
+    "name",
+    "category",
+    "entity_type",
+    "geographic_association",
+    "description",
+    "review_status",
+    "reference_family"
+  ],
+  "inherit": false,
+  "bool01": false,
+  "quotes": true,
+  "nulls": false,
+  "types": {}
+}

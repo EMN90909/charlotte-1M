@@ -1,0 +1,21 @@
+{
+  "separator": " ",
+  "records": "LF",
+  "header": true,
+  "columns": [
+    "id",
+    "name",
+    "associated_country_or_territory",
+    "region",
+    "field",
+    "occupation",
+    "notable_fact",
+    "review_status",
+    "reference_lookup"
+  ],
+  "inherit": false,
+  "bool01": false,
+  "quotes": true,
+  "nulls": false,
+  "types": {}
+}
