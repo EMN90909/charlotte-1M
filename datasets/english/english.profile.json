@@ -1,0 +1,20 @@
+{
+  "format": "NQSV v0.1.1",
+  "separator": "single space outside quoted fields",
+  "records": "LF",
+  "header": true,
+  "columns": [
+    "id",
+    "split",
+    "category",
+    "system",
+    "user",
+    "assistant"
+  ],
+  "inherit": false,
+  "bool01": false,
+  "quotes": true,
+  "escaping": "Backslash escapes the next character inside quoted fields.",
+  "nulls": false,
+  "types": {}
+}
