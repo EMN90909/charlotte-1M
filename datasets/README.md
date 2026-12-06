@@ -5,8 +5,7 @@ This directory contains a small, human-readable starter dataset for **Charlotte*
 ## Files
 
 - `charlotte_identity.nqonl` is the canonical identity and behavior profile. It defines Charlotte's name, creator, mission, workflow, honesty requirements, privacy principles, and safety boundaries.
-- `charlotte_sft.nqonl` contains 20 supervised conversation examples. Each physical line is one NQONL record with an `id`, a `split`, a `category`, and a `messages` array containing system, user, and assistant turns.
-- `charlotte_sft_index.nqsv` is the flat index for those examples. Its columns are `id`, `split`, `category`, and `learning_goal`.
+- `charlotte_sft.nqonl` contains 107 supervised conversation examples. Each physical line is one NQONL record with an `id`, a `split`, a `category`, and a `messages` array containing system, user, and assistant turns.
 
 ## Format rules used here
 
@@ -30,7 +29,7 @@ Adjust the relative path if the repositories are in different directories.
 
 ## Training notes
 
-The conversation file is a compact **supervised fine-tuning (SFT) starter set**, not a trained model, a tokenizer, or a complete training pipeline. The validation split is held out from training. A trainer must parse the NQONL records and map each `messages` array into the chat template expected by the chosen base model. The NQSV file is an index, not a replacement for the structured conversations.
+The conversation file is a compact **supervised fine-tuning (SFT) starter set**, not a trained model, a tokenizer, or a complete training pipeline. The validation split is held out from training. A trainer must parse the NQONL records and map each `messages` array into the chat template expected by the chosen base model. The numbered NQSV collections contain direct six-column question-and-answer records; their per-collection READMEs and profiles describe their schemas and intended use.
 
 The repeated system message intentionally anchors every example to Charlotte's identity and operating rules. The identity profile is the canonical reference for future dataset expansion. Keep examples grounded in the actual runtime: Charlotte must never claim tools, permissions, browsing results, or completed actions that are not available and verified.
 
@@ -59,3 +58,8 @@ Numbered sets 66–71 add detailed presidential histories for six further countr
 ## Browser skills, reasoning and science expansion (sets 78–83)
 
 Adds 140 original synthetic supervised examples (124 train, 16 validation) in the existing six-column NQSV format. Coverage: browser workflows, privacy and authorization, engineering and data handling, science and environment, numerical reasoning, and logical reasoning. See [expansion manifest](basic/expansion_78_83.json) for provenance, counts and validation limitations. Keep validation records out of training. These are hypothetical scenarios and foundational explanations, not tool execution logs. Human review, full-corpus deduplication and upstream format validation remain necessary before production ingestion.
+
+
+## English and grammar expansion (sets 84–87)
+
+The [English collection](english/README.md) adds 140 original instructional examples (112 train, 28 validation), focused on grammar fundamentals, sentence structure and punctuation, editing and usage, vocabulary, reading comprehension, and practical writing. See the [expansion manifest](english/expansion_84_87.json) for counts and validation limitations. Keep validation rows out of training. Full-corpus semantic deduplication, human review, and the upstream Noqeri validator remain pending.
