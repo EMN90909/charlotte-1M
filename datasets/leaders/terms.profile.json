@@ -1,0 +1,28 @@
+{
+  "separator": " ",
+  "records": "LF",
+  "header": true,
+  "columns": [
+    "id",
+    "iso2",
+    "country",
+    "office",
+    "leader",
+    "term_start",
+    "term_end",
+    "scheduled_end",
+    "election_years",
+    "entry_method",
+    "life_status_as_of",
+    "death_year",
+    "deputy_office",
+    "deputies_during_term",
+    "as_of",
+    "sources"
+  ],
+  "inherit": false,
+  "bool01": false,
+  "quotes": true,
+  "nulls": false,
+  "types": {}
+}

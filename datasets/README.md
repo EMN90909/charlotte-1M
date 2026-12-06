@@ -41,3 +41,7 @@ The repeated system message intentionally anchors every example to Charlotte's i
 ## Country and continent expansion
 
 `basic/set11.nqsv` through `basic/set17.nqsv` add 507 country and continent question/answer records. The [country reference collection](countries/README.md) includes 250 entities and seven regional summaries, along with explicit NQSV profiles, source attribution and ODbL license. Keep these source-derived files under their documented license.
+
+## Historical leadership
+
+See [historical leadership datasets](leaders/README.md) for the global candidate index and detailed presidential histories in sets 18–20. Unreviewed candidate tables must not be used for training.

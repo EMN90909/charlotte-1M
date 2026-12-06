@@ -1,0 +1,29 @@
+{
+  "separator": " ",
+  "records": "LF",
+  "header": true,
+  "columns": [
+    "id",
+    "iso2",
+    "country",
+    "continent",
+    "leader",
+    "wikidata_id",
+    "office_source_label",
+    "term_start",
+    "term_end",
+    "source_statement",
+    "election_years",
+    "life_status",
+    "death_year",
+    "deputies",
+    "review_status",
+    "snapshot_date",
+    "source_url"
+  ],
+  "inherit": false,
+  "bool01": false,
+  "quotes": true,
+  "nulls": false,
+  "types": {}
+}
